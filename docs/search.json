@@ -4,7 +4,7 @@
     "href": "story_telling.html",
     "title": "about me",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "MarkDown Basics\n\n\n\n Back to top",
     "crumbs": [
       "Story Telling"
     ]
@@ -128,9 +128,9 @@
   {
     "objectID": "competition.html",
     "href": "competition.html",
-    "title": "about me",
+    "title": "Your_Name - Data Science Portfolio",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "MarkDown Basics\n\n\n\n Back to top",
     "crumbs": [
       "Competitions",
       "Competition"
@@ -194,9 +194,9 @@
   {
     "objectID": "cleansing.html",
     "href": "cleansing.html",
-    "title": "about me",
+    "title": "Your_Name - Data Science Portfolio",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "MarkDown Basics\n\n\n\n Back to top",
     "crumbs": [
       "Data Cleansing"
     ]
@@ -300,9 +300,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Your_Name - Data Science Portfolio",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "MarkDown Basics\n\n\n\n Back to top"
   },
   {
     "objectID": "index.html#title-2-header",
@@ -363,5 +363,12 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "docs/competition.html",
+    "href": "docs/competition.html",
+    "title": "Your_Name - Data Science Portfolio",
+    "section": "",
+    "text": "MarkDown Basics\n\n\n\n Back to top"
   }
 ]
